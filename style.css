@@ -1,0 +1,81 @@
+*{
+    margin : 0 ; 
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins' , sans-serif;
+}
+body{
+    display: flex;
+    align-items: center ;
+    justify-content: center ;/*centre verticalement le contenu*/
+    height: 100vh;
+    flex-direction: column;/*aligner les elts sous form de column*/
+    background-color: #a0aad4 ;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    background-color: #fff;
+    padding: 25px;
+    box-shadow: 0 0 10px rgba(0 ,0 ,0 , 0.2);/* petite ombre grise pour donner du relief*/
+    border-radius: 6px;
+
+}
+.choix{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;/*espace maximal entre les deux côtés*/
+}
+.choix h4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-transform: uppercase;/*met tout en majuscules*/
+    color: #999;
+
+}
+img{
+    width: 60px;
+    height: 60px;
+    margin: 20px 0;
+}
+ button{
+    padding : 5px 30px ; 
+    margin-top : 20px ; 
+    border : 1px solid #5472f0 ; 
+    background-color: #5472f0;
+    color : #fff ; 
+    cursor : pointer ; 
+    border-radius : 6px ; 
+    transition : 0.5s ; 
+    text-transform: capitalize; 
+ }
+ button:focus{
+    background: #fff;
+    color :#5372f0 ;
+ }
+
+
+ img {
+  width: 60px;
+  height: 60px;
+  margin: 20px 0;
+  transition: transform 0.3s ease; /*: prépare un effet fluide pour les transformations (zoom au survol)*/
+}
+
+img:hover {
+  transform: scale(1.2);/*Au survol (hover), l’image grandit de 20% avec un effet doux*/
+}
+#resultat {
+  font-size: 20px;
+  font-weight: bold;
+  color: #5372f0;
+  animation: apparition 0.6s ease;
+}
+@keyframes apparition {
+  0% { opacity: 0; transform: scale(0.5); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
